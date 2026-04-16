@@ -1,0 +1,65 @@
+/* Marca IA oculta */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* NAV */
+nav {
+    background-color: black;
+    padding: 10px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+/* HOME */
+#home {
+    text-align: center;
+    background-color: #ff4d4d;
+    color: white;
+    padding: 60px;
+}
+
+/* OFERTAS */
+#ofertas {
+    text-align: center;
+    padding: 40px;
+}
+
+.contenedor-ofertas {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.oferta {
+    border: 1px solid #ccc;
+    padding: 15px;
+    width: 200px;
+}
+
+/* GALERÍA */
+.grid-galeria {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    padding: 20px;
+}
+
+/* FOOTER */
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
